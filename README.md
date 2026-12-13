@@ -1,16 +1,11 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+ExamMind AI 🎓🤖
+Turn your study notes into personalized practice exams with AI.
+ExamMind AI is an AI-powered exam preparation platform that helps students study smarter. Upload your notes, choose your desired marks and difficulty level, and let Google Gemini generate a customized practice exam. After completing the exam, submit your answers to receive AI-powered evaluation, marks, and personalized feedback.
+🚀 Features
+AI Exam Generation: Convert uploaded study notes into customized question papers.
+Customizable Difficulty: Choose the difficulty level of your practice exam.
+Flexible Marks: Generate papers according to your desired total marks.
+AI Answer Evaluation: Submit your answers and receive automated evaluation.
+Personalized Feedback: Identify mistakes, strengths, and areas that need improvement.
+Simple Dashboard: Access the main exam-generation workflow through an interactive interface.
